@@ -1,15 +1,8 @@
-1.First of all, download Visual Studio Code.
+# سلام
 ***
-2. To download help from this link, link: https://soft98.ir/software/programming/53-visual-studio-code.html
+## به این حساب گیت هاب خوش امدید
 ***
-3. Note that the software specifications must be compatible with your device.
+### این حساب برای پروزه ی من و یاسین طراحی شده است
 ***
-4. If you have a problem, contact me.
+### روز خوبی را برای شما ارزو می کنم
 ***
-5. This is the first step. Wait for me to send you the code files.
-***
-
-Good luck.
-
-
-سهيل ثابت
